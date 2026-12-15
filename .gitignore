@@ -12,3 +12,7 @@ IRSviking/Assets/Viking Village/Textures/wood_tiled_01_n.tif
 IRSviking/Assets/Viking Village/Textures/wood_tiled_02_n.tif
 IRSviking/Assets/Viking Village/Textures/wood_tiled_02_o.tif
 IRSviking/Assets/Viking Village/Textures/wood_tiled_03_a.tif
+*.tif
+Library/Artifacts/eb/ebe6236ed6d44700fb097318a62441db
+Library/PackageCache/com.unity.burst@bfa84123c21a/.Runtime/libburst-llvm-23.so
+Library/PackageCache/com.unity.burst@bfa84123c21a/.Runtime/libburst-llvm-23.dylib
